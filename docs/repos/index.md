@@ -26,4 +26,4 @@ is the provider for Arduino Modulino boards, unreleased;
 [anolis-telemetry-export](https://github.com/anolishq/anolis-telemetry-export)
 exports the runtime's telemetry from InfluxDB; and
 [anolis-projects](https://github.com/anolishq/anolis-projects) holds machine
-configurations for specific deployments, such as bioreactor-v1.
+configurations for specific deployments, such as bioreactor-dual-dosing.

@@ -36,7 +36,7 @@ calls are allowed.
 
 Anolis is for engineers building lab or process equipment from off-the-shelf
 and custom boards who want one control and safety model across all of it. The
-[bioreactor project](https://github.com/anolishq/anolis-projects/tree/main/projects/bioreactor-v1)
+[bioreactor project](https://github.com/anolishq/anolis-projects/tree/main/projects/bioreactor-dual-dosing)
 is a working example.
 
 ## The parts
@@ -52,4 +52,4 @@ is a working example.
 | [anolis-workbench](/repos/anolis-workbench/) | Desktop and browser app to compose a machine's configuration, provision it, and operate it |
 | [fluxgraph](/repos/fluxgraph/) | C++ signal-graph simulation library that provider-sim can use as a physics engine |
 | [anolis-telemetry-export](https://github.com/anolishq/anolis-telemetry-export) | Service for authenticated exports of the runtime's telemetry from InfluxDB |
-| [anolis-projects](https://github.com/anolishq/anolis-projects) | Machine configurations for specific deployments; bioreactor-v1 installs with `install.sh` |
+| [anolis-projects](https://github.com/anolishq/anolis-projects) | Machine configurations for specific deployments; bioreactor-dual-dosing installs with `install.sh` |
