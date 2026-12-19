@@ -106,6 +106,7 @@ const sidebar: SidebarItem[] = [
       { text: 'Configure the runtime', link: '/repos/anolis/configuration' },
       { text: 'Secure the HTTP API', link: '/repos/anolis/security' },
       { text: 'Commissioning handoff', link: '/repos/anolis-workbench/commissioning-handoff-runbook' },
+      { text: 'Write a provider', link: '/guides/write-a-provider' },
       { text: 'Simulated devices', link: '/repos/anolis-provider-sim/configuration' },
       { text: 'BREAD boards', link: '/repos/anolis-provider-bread/' },
       { text: 'EZO sensors', link: '/repos/anolis-provider-ezo/' },
