@@ -27,6 +27,11 @@ which have run on real hardware.
 
 Read [Safety](/repos/anolis/safety) before you power any actuator.
 
+## Connect a device of your own
+
+[Write a provider](/guides/write-a-provider) for a device that no provider
+supports yet, in C++, Python, Rust or another language.
+
 ## Build from source
 
 For working on the runtime or a provider.
