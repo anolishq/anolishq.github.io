@@ -109,7 +109,19 @@ components:
 `install.sh` downloads the release, checks it against `SHA256SUMS` and installs
 it like any other provider.
 
-The workbench can edit a provider's config after `anolis-workbench provider
-import`, but it refuses the schema of a provider built from a template
-([anolis-protocol#119](https://github.com/anolishq/anolis-protocol/issues/119)).
-Until that is fixed, write the provider's config file by hand.
+To edit the provider's config in the workbench, import its config schema. Run
+this as the user the workbench runs as:
+
+```sh
+anolis-provider-bme280-lab --config-schema > bme280-lab-0.1.0.json
+anolis-workbench provider import bme280-lab-0.1.0.json \
+  --repo your-account/anolis-provider-bme280-lab
+```
+
+Import again after each release, because the workbench keeps one schema per
+version. In the desktop app, import the file under "Provider schemas" in Compose.
+
+The workbench refuses a schema file that has no `provider_version`, or that uses
+`$ref`. The Python SDK, the Rust SDK from v0.1.2 and the C++ template take care of
+both. Otherwise, do it yourself: add your provider's version as a top-level
+`provider_version` in what `--config-schema` prints, and write nested types inline.
