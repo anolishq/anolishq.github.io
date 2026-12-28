@@ -35,10 +35,10 @@ trailing slash matches directories only. Blank lines and lines starting with
 
 The static `docs/repos/index.md` is preserved between runs.
 
-Only `<docsPath>` is copied. A relative link in a repo's docs that leaves
-`<docsPath>`, such as `../schemas/README.md`, is rewritten to the same file on
-GitHub at the pinned `ref` (`scripts/outside-links.mjs`). Images are not
-rewritten: keep them inside `docs/`.
+Only `<docsPath>` is copied. An inline link in a repo's docs that leaves
+`<docsPath>`, such as `[schemas](../schemas/README.md)`, is rewritten to the same
+file on GitHub at the pinned `ref` (`scripts/outside-links.mjs`). Images,
+reference-style links and HTML links are not rewritten.
 
 VitePress runs with `ignoreDeadLinks: false`, so a link to a page or file that
 does not exist fails the site build. To confirm a fix in a source repo, re-run a

@@ -34,10 +34,6 @@ test("its anchor is kept, and code in the link text does not hide it", () => {
   );
 });
 
-test("a reference-style definition is rewritten", () => {
-  assert.equal(link("[k]: ../../tools/kernel/README.md"), `[k]: ${GITHUB}/tools/kernel/README.md`);
-});
-
 test("links inside docs/, URLs, anchors and site paths are left alone", () => {
   for (const same of ["[i](../index.md)", "[e](https://example.org/a)", "[a](#top)", "[s](/repos/)", "[m](mailto:a@b.c)"]) {
     assert.equal(link(same), same);
@@ -45,11 +41,13 @@ test("links inside docs/, URLs, anchors and site paths are left alone", () => {
 });
 
 test("a link to a file the repo does not have is left for the build to refuse", () => {
-  const dead = "[k](../../tools/gone/README.md)";
-  assert.equal(link(dead), dead);
+  for (const dead of ["[k](../../tools/gone/README.md)", "[k](../../100%)"]) {
+    assert.equal(link(dead), dead);
+  }
 });
 
 test("an image is left alone: a GitHub page is not an image", () => {
-  const image = "![k](../../tools/kernel/README.md)";
-  assert.equal(link(image), image);
+  for (const image of ["![k](../../tools/kernel/README.md)", "![k][p]\n\n[p]: ../../tools/kernel/README.md"]) {
+    assert.equal(link(image), image);
+  }
 });

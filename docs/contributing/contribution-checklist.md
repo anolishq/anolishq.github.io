@@ -30,8 +30,8 @@ Use this checklist before opening a pull request.
 1. Do not manually edit generated repo docs under `docs/repos/<repo>/`.
 2. Update generators or source repos instead of patching generated files.
 3. Keep `docs/repos/index.md` as the canonical hand-authored repos landing page.
-4. In a source repo's `docs/`, a relative link to a file outside `docs/` is
-   fine: the site points it at that file on GitHub. An image must be inside
+4. In a source repo's `docs/`, an inline relative link to a file outside `docs/`
+   is fine: the site points it at that file on GitHub. An image must be inside
    `docs/`. See
    [Repo docs aggregation](./aggregation-and-reference.md#repo-docs-aggregation).
 

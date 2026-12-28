@@ -63,8 +63,8 @@ page or a release where one exists. Do not copy them by hand.
 ## Links
 
 - Link within a repository's `docs/` with relative paths.
-- Link to a file outside `docs/` with an absolute GitHub URL. Only `docs/` is
-  published, so a relative link out of it breaks the site build. See
+- Link to a file outside `docs/` with an inline relative link too: the site
+  points it at that file on GitHub. An image must be inside `docs/`. See
   [Repo docs aggregation](./aggregation-and-reference.md#repo-docs-aggregation).
 - Cite an issue number only for planned behaviour or a known limitation the
   reader may hit.
