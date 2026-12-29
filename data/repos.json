@@ -16,13 +16,13 @@
   {
     "name": "anolis-provider-bread",
     "repo": "anolishq/anolis-provider-bread",
-    "ref": "v0.17.0",
+    "ref": "v0.18.0",
     "docsPath": "docs"
   },
   {
     "name": "anolis-provider-ezo",
     "repo": "anolishq/anolis-provider-ezo",
-    "ref": "v0.7.0",
+    "ref": "v0.8.0",
     "docsPath": "docs"
   },
   {
@@ -55,7 +55,7 @@
   {
     "name": "anolis-workbench",
     "repo": "anolishq/anolis-workbench",
-    "ref": "v0.33.4",
+    "ref": "v0.35.0",
     "docsPath": "docs"
   },
   {
